@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BriksEstate | Find Your Dream Property</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="navbar">
+    <div class="container brand">
+      <div class="logo">🏠</div>
+      <h1 id="slideText">BriksEstate</h1>
+    </div>
+
+    <nav>
+      <a href="#">Buy</a>
+      <a href="#">Rent</a>
+      <a href="#">Commercial</a>
+      <a href="#">Agents</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-text">
+      <h1>Find your dream home today</h1>
+      <p>Discover top-rated properties across India</p>
+    </div>
+  </section>
+
+  <!-- FILTER BAR -->
+  <section class="filters">
+    <input type="text" id="search" placeholder="Search by city or property..." />
+    <select id="filter-type">
+      <option value="all">All Types</option>
+      <option value="house">House</option>
+      <option value="apartment">Apartment</option>
+      <option value="villa">Villa</option>
+      <option value="commercial">Commercial</option>
+    </select>
+    <input type="number" id="min-price" placeholder="Min Price" />
+    <input type="number" id="max-price" placeholder="Max Price" />
+    <select id="sort">
+      <option value="latest">Latest</option>
+      <option value="price-asc">Price: Low → High</option>
+      <option value="price-desc">Price: High → Low</option>
+    </select>
+    <button id="filter-btn">Search</button>
+  </section>
+
+  <!-- PROPERTY LIST -->
+  <main id="property-list" class="property-list"></main>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="close" class="close">&times;</span>
+      <img id="modal-img" />
+      <h2 id="modal-title"></h2>
+      <p id="modal-city"></p>
+      <p id="modal-price"></p>
+      <p id="modal-area"></p>
+      <p id="modal-beds"></p>
+      <p id="modal-desc"></p>
+      <a href="#" id="modal-call" class="btn">📞 Call Seller</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© <span id="year"></span> BriksEstate </p>
+  </footer>
+
+  <!-- ✅ CHATBOT -->
+  <div id="chatbot-icon">💬</div>
+
+  <div class="chatbot-popup" id="chatbot-popup">
+    <div class="chatbot-header">
+      <span>🏠 BriksEstate Assistant</span>
+      <button id="close-chat">✖</button>
+    </div>
+    <div class="chatbot-body" id="chat-body">
+      <div class="bot-message">Hi! 👋 I'm your real estate assistant. How can I help you today?</div>
+    </div>
+    <div class="chatbot-input">
+      <input type="text" id="chat-input" placeholder="Ask about properties..." />
+      <button id="send-btn">Send</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
